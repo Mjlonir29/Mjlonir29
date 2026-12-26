@@ -24,9 +24,11 @@
     <a href="https://github.com/Mjlonir29?tab=repositories">
       <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FMjlonir29&query=%24.public_repos&label=Public%20Repos&style=for-the-badge&color=4F46E5&labelColor=0D1117&logo=github&logoColor=A5B4FC" alt="Public Repos" />
     </a>
+    <!-- OSS_BADGE:START -->
     <a href="#open-source">
       <img src="https://img.shields.io/badge/Open%20Source-7%20Merged%20%7C%208%20Open-059669?style=for-the-badge&labelColor=0D1117&logo=git&logoColor=34D399" alt="Open Source PRs" />
     </a>
+    <!-- OSS_BADGE:END -->
   </p>
 
   <p align="center">
@@ -78,69 +80,71 @@
 
 ### 🌍 `open_source // upstream_contributions`
 
+<!-- OSS_SECTION:START -->
 > **15 Pull Requests** across **10 open-source repositories** — **7 Merged** & **8 Open**
 
 <table>
   <thead>
     <tr>
       <th align="left">Repository</th>
-      <th align="left">Contribution Summary</th>
+      <th align="left">Pull Requests</th>
       <th align="center">Status</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td><a href="https://github.com/openwisp/openwisp-monitoring"><b>openwisp/openwisp-monitoring</b></a></td>
-      <td>Ensure consistent types for disk &amp; memory metrics (<code>#912</code>)</td>
-      <td align="center"><img src="https://img.shields.io/badge/OPEN-238636?style=flat-square" alt="Open" /></td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/openwisp/django-minify-compress-staticfiles"><b>openwisp/django-minify-compress-staticfiles</b></a></td>
-      <td>Add Python 3.14 &amp; 3.15 support to CI matrix (<code>#27</code>)</td>
-      <td align="center"><img src="https://img.shields.io/badge/OPEN-238636?style=flat-square" alt="Open" /></td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/mesa/mesa"><b>mesa/mesa</b></a></td>
-      <td>Fix Schelling Homophily slider step + add <code>data_collection</code> regression test (<code>#4721</code>)</td>
-      <td align="center"><img src="https://img.shields.io/badge/1%20MERGED-8957E5?style=flat-square" alt="Merged" /> <img src="https://img.shields.io/badge/1%20OPEN-238636?style=flat-square" alt="Open" /></td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/mesa/mesa-examples"><b>mesa/mesa-examples</b></a></td>
-      <td>Use model RNG for seeded reproducibility in <code>hotelling_law</code> &amp; <code>urban_growth</code></td>
-      <td align="center"><img src="https://img.shields.io/badge/1%20MERGED-8957E5?style=flat-square" alt="Merged" /> <img src="https://img.shields.io/badge/1%20OPEN-238636?style=flat-square" alt="Open" /></td>
+      <td><a href="https://github.com/Bash-Entertainment/bash-fighter"><b>Bash-Entertainment/bash-fighter</b></a></td>
+      <td>• <a href="https://github.com/Bash-Entertainment/bash-fighter/pull/351"><code>#351</code></a> Aim up air and down air limbs into their hitboxes (#346)<br/>• <a href="https://github.com/Bash-Entertainment/bash-fighter/pull/345"><code>#345</code></a> Make left and right attack limb poses mirror (#342)<br/>• <a href="https://github.com/Bash-Entertainment/bash-fighter/pull/344"><code>#344</code></a> Label local players P1 and P2 (#332)<br/>• <a href="https://github.com/Bash-Entertainment/bash-fighter/pull/333"><code>#333</code></a> Dismiss local match attack prompt on first human attack (#331)</td>
+      <td align="center"><img src="https://img.shields.io/badge/3%20MERGED-8957E5?style=flat-square" alt="Merged" /> <img src="https://img.shields.io/badge/OPEN-238636?style=flat-square" alt="Open" /></td>
     </tr>
     <tr>
       <td><a href="https://github.com/zulip/python-zulip-api"><b>zulip/python-zulip-api</b></a></td>
-      <td>Strip URL path params from request body; skip empty lines in RSS feeds file</td>
+      <td>• <a href="https://github.com/zulip/python-zulip-api/pull/990"><code>#990</code></a> api: Strip URL path parameters from request body<br/>• <a href="https://github.com/zulip/python-zulip-api/pull/989"><code>#989</code></a> rss: Skip empty lines in feeds file</td>
       <td align="center"><img src="https://img.shields.io/badge/2%20OPEN-238636?style=flat-square" alt="Open" /></td>
     </tr>
     <tr>
+      <td><a href="https://github.com/mesa/mesa-examples"><b>mesa/mesa-examples</b></a></td>
+      <td>• <a href="https://github.com/mesa/mesa-examples/pull/588"><code>#588</code></a> urban_growth: use model RNG for reproducibility and fix boundary check<br/>• <a href="https://github.com/mesa/mesa-examples/pull/569"><code>#569</code></a> Use model RNG in hotelling_law for seeded reproducibility</td>
+      <td align="center"><img src="https://img.shields.io/badge/MERGED-8957E5?style=flat-square" alt="Merged" /> <img src="https://img.shields.io/badge/OPEN-238636?style=flat-square" alt="Open" /></td>
+    </tr>
+    <tr>
       <td><a href="https://github.com/DresdenGman/EPSILON-trading-simulator"><b>DresdenGman/EPSILON-trading-simulator</b></a></td>
-      <td>Add Python 5-axis <code>epsilon*</code> search &amp; conformance vectors (<code>#80</code>)</td>
+      <td><a href="https://github.com/DresdenGman/EPSILON-trading-simulator/pull/83"><code>#83</code></a> Add 5-axis epsilon* search and conformance vectors (#80)</td>
       <td align="center"><img src="https://img.shields.io/badge/MERGED-8957E5?style=flat-square" alt="Merged" /></td>
     </tr>
     <tr>
       <td><a href="https://github.com/Xylos-Labs/agent-memory-mini"><b>Xylos-Labs/agent-memory-mini</b></a></td>
-      <td>Add <code>edit --remove-tag</code> CLI command to remove tags from notes</td>
+      <td><a href="https://github.com/Xylos-Labs/agent-memory-mini/pull/416"><code>#416</code></a> Remove a tag from a note with edit --remove-tag</td>
       <td align="center"><img src="https://img.shields.io/badge/MERGED-8957E5?style=flat-square" alt="Merged" /></td>
     </tr>
     <tr>
-      <td><a href="https://github.com/Bash-Entertainment/bash-fighter"><b>Bash-Entertainment/bash-fighter</b></a></td>
-      <td>Dismiss attack prompt on first input (<code>#331</code>), P1/P2 labels (<code>#332</code>), mirror attack poses (<code>#342</code>)</td>
-      <td align="center"><img src="https://img.shields.io/badge/3%20MERGED-8957E5?style=flat-square" alt="Merged" /></td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/caesar0301/treelib"><b>caesar0301/treelib</b></a></td>
-      <td>Shallow-copy successor list in <code>Node.clone_pointers</code></td>
+      <td><a href="https://github.com/Priyanshu-byte-coder/devtrack"><b>Priyanshu-byte-coder/devtrack</b></a></td>
+      <td><a href="https://github.com/Priyanshu-byte-coder/devtrack/pull/5381"><code>#5381</code></a> Use supported GraphQL connections for discussion analytics (#5104)</td>
       <td align="center"><img src="https://img.shields.io/badge/OPEN-238636?style=flat-square" alt="Open" /></td>
     </tr>
     <tr>
-      <td><a href="https://github.com/Priyanshu-byte-coder/devtrack"><b>Priyanshu-byte-coder/devtrack</b></a></td>
-      <td>Use supported GraphQL connections for discussion analytics (<code>#5104</code>)</td>
+      <td><a href="https://github.com/mesa/mesa"><b>mesa/mesa</b></a></td>
+      <td><a href="https://github.com/mesa/mesa/pull/5072"><code>#5072</code></a> Fix Schelling Homophily slider step to match 0.4 default</td>
+      <td align="center"><img src="https://img.shields.io/badge/MERGED-8957E5?style=flat-square" alt="Merged" /></td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/caesar0301/treelib"><b>caesar0301/treelib</b></a></td>
+      <td><a href="https://github.com/caesar0301/treelib/pull/272"><code>#272</code></a> Shallow-copy successor list in Node.clone_pointers</td>
+      <td align="center"><img src="https://img.shields.io/badge/OPEN-238636?style=flat-square" alt="Open" /></td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/openwisp/openwisp-monitoring"><b>openwisp/openwisp-monitoring</b></a></td>
+      <td><a href="https://github.com/openwisp/openwisp-monitoring/pull/920"><code>#920</code></a> Ensure consistent types for disk and memory metrics #912</td>
+      <td align="center"><img src="https://img.shields.io/badge/OPEN-238636?style=flat-square" alt="Open" /></td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/openwisp/django-minify-compress-staticfiles"><b>openwisp/django-minify-compress-staticfiles</b></a></td>
+      <td><a href="https://github.com/openwisp/django-minify-compress-staticfiles/pull/31"><code>#31</code></a> Added Python 3.14 and 3.15 support to CI #27</td>
       <td align="center"><img src="https://img.shields.io/badge/OPEN-238636?style=flat-square" alt="Open" /></td>
     </tr>
   </tbody>
 </table>
+<!-- OSS_SECTION:END -->
 
 ---
 
