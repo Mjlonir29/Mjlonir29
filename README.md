@@ -4,36 +4,38 @@
 
 <a name="top"></a>
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0F1A,50:0F2942,100:0B4F6C&height=230&section=header&text=SUMIT%20MALVIYA&fontSize=44&fontColor=F8FAFC&animation=fadeIn&fontAlignY=38&desc=Open-Source%20Contributor%20%E2%80%A2%20Python%20%26%20AI%20Systems%20%E2%80%A2%20Full-Stack%20Engineer&descSize=16&descAlignY=60&descColor=7DF9FF" width="100%" alt="Sumit Malviya Header Banner" />
+  <img src="./assets/hero-banner.svg" width="100%" alt="Sumit Malviya — Open-Source Contributor, AI &amp; Full-Stack Engineer" />
+
+  <br/>
 
   <a href="https://github.com/Mjlonir29">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1100&color=00F0FF&center=true&vCenter=true&width=700&lines=Python+is+fun+%7C+Contributing+to+OpenWISP%2C+Mesa+%26+Zulip;Building+Self-Contained+AI%2C+ML+%26+Forensic+Vision+Systems;Designing+Compiler+Pipelines+%26+Browser-Native+Dev+Tools;Shipping+Full-Stack+Web+Apps+(FastAPI+%E2%80%A2+Next.js+%E2%80%A2+MERN+%E2%80%A2+Laravel)" alt="Typing Animation" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=1200&color=38BDF8&center=true&vCenter=true&width=760&height=34&lines=Python+is+fun+%7C+Contributing+to+OpenWISP%2C+Mesa+%26+Zulip;Building+AI%2C+ML+%26+Forensic+Vision+Pipelines;Designing+Mini+IDEs+%26+Compiler+Toolchains;Shipping+FastAPI+%E2%80%A2+Next.js+%E2%80%A2+MERN+%E2%80%A2+Laravel+Apps" alt="Animated Developer Tagline" />
   </a>
 
-  <br/><br/>
+  <br/>
 
   <p align="center">
     <a href="https://github.com/Mjlonir29">
-      <img src="https://komarev.com/ghpvc/?username=Mjlonir29&label=Views&color=00F0FF&style=for-the-badge&labelColor=0D1117" alt="Profile Views" />
+      <img src="https://komarev.com/ghpvc/?username=Mjlonir29&label=Views&color=0891B2&style=for-the-badge&labelColor=0D1117" alt="Profile Views" />
     </a>
     <a href="https://github.com/Mjlonir29?tab=followers">
-      <img src="https://img.shields.io/github/followers/Mjlonir29?label=Followers&logo=github&style=for-the-badge&color=00F0FF&labelColor=0D1117&logoColor=00F0FF" alt="Followers" />
+      <img src="https://img.shields.io/github/followers/Mjlonir29?label=Followers&logo=github&style=for-the-badge&color=0284C7&labelColor=0D1117&logoColor=38BDF8" alt="Followers" />
     </a>
     <a href="https://github.com/Mjlonir29?tab=repositories">
-      <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FMjlonir29&query=%24.public_repos&label=Public%20Repos&style=for-the-badge&color=7AA2F7&labelColor=0D1117&logo=bookstack&logoColor=7AA2F7" alt="Public Repos" />
+      <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FMjlonir29&query=%24.public_repos&label=Public%20Repos&style=for-the-badge&color=4F46E5&labelColor=0D1117&logo=github&logoColor=A5B4FC" alt="Public Repos" />
     </a>
     <a href="#open-source">
-      <img src="https://img.shields.io/badge/Open%20Source-5%20Merged%20%7C%2010%20Open%20PRs-00FF9D?style=for-the-badge&labelColor=0D1117&logo=git&logoColor=00FF9D" alt="Open Source PRs" />
+      <img src="https://img.shields.io/badge/Open%20Source-5%20Merged%20%7C%2010%20Open-059669?style=for-the-badge&labelColor=0D1117&logo=git&logoColor=34D399" alt="Open Source PRs" />
     </a>
   </p>
 
   <p align="center">
-    <a href="#about"><code>[ ⚡ About ]</code></a> &nbsp;·&nbsp;
-    <a href="#open-source"><code>[ 🌍 Open Source ]</code></a> &nbsp;·&nbsp;
-    <a href="#projects"><code>[ 🚀 Projects ]</code></a> &nbsp;·&nbsp;
-    <a href="#tech-stack"><code>[ 🛠️ Tech Stack ]</code></a> &nbsp;·&nbsp;
-    <a href="#telemetry"><code>[ 📊 Stats ]</code></a> &nbsp;·&nbsp;
-    <a href="#contact"><code>[ 📬 Contact ]</code></a>
+    <a href="#about"><b>About</b></a> &nbsp;&nbsp;·&nbsp;&nbsp;
+    <a href="#open-source"><b>Open Source</b></a> &nbsp;&nbsp;·&nbsp;&nbsp;
+    <a href="#projects"><b>Projects</b></a> &nbsp;&nbsp;·&nbsp;&nbsp;
+    <a href="#tech-stack"><b>Tech Stack</b></a> &nbsp;&nbsp;·&nbsp;&nbsp;
+    <a href="#telemetry"><b>Stats</b></a> &nbsp;&nbsp;·&nbsp;&nbsp;
+    <a href="#contact"><b>Contact</b></a>
   </p>
 </div>
 
@@ -401,18 +403,20 @@
   <p>Open to open-source collaborations, internships, and interesting engineering problems.</p>
 
   <a href="mailto:sm2462005@gmail.com">
-    <img src="https://img.shields.io/badge/Email-sm2462005%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D1117" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-sm2462005%40gmail.com-DC2626?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D1117" alt="Email" />
   </a>
   &nbsp;
   <a href="https://github.com/Mjlonir29">
-    <img src="https://img.shields.io/badge/GitHub-%40Mjlonir29-00F0FF?style=for-the-badge&logo=github&logoColor=00F0FF&labelColor=0D1117" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-%40Mjlonir29-0891B2?style=for-the-badge&logo=github&logoColor=38BDF8&labelColor=0D1117" alt="GitHub" />
   </a>
 
   <br/><br/>
 
-  <a href="#top"><code>[ ⬆ Back to Top ]</code></a>
+  <a href="#top"><b>↑ Back to Top</b></a>
 </div>
 
+<br/>
+
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0F1A,50:0F2942,100:0B4F6C&height=110&section=footer" width="100%" alt="Footer Wave" />
+  <img src="./assets/footer-wave.svg" width="100%" alt="Footer" />
 </div>

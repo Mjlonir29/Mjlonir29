@@ -1,0 +1,35 @@
+<svg width="900" height="90" viewBox="0 0 900 90" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="fbg" x1="0" y1="0" x2="900" y2="90" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="50%" stop-color="#0C172A"/>
+      <stop offset="100%" stop-color="#081C2E"/>
+    </linearGradient>
+    <linearGradient id="fline" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#06B6D4" stop-opacity="0.75"/>
+      <stop offset="50%" stop-color="#6366F1" stop-opacity="0.8"/>
+      <stop offset="70%" stop-color="#10B981" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="fclip">
+      <rect x="1" y="1" width="898" height="88" rx="12"/>
+    </clipPath>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#fclip)">
+    <rect x="0" y="0" width="900" height="90" fill="url(#fbg)"/>
+    <path d="M0 32 Q 225 6 450 28 T 900 24 L 900 90 L 0 90 Z" fill="#0891B2" fill-opacity="0.08"/>
+    <path d="M0 48 Q 225 72 450 44 T 900 54 L 900 90 L 0 90 Z" fill="#6366F1" fill-opacity="0.08"/>
+    <rect x="0" y="0" width="900" height="2" fill="url(#fline)"/>
+    <text x="450" y="46" text-anchor="middle" class="mono" font-size="12.5" fill="#94A3B8" letter-spacing="0.6">
+      SUMIT MALVIYA &#183; @Mjlonir29 &#183; INDIA
+    </text>
+    <text x="450" y="67" text-anchor="middle" class="mono" font-size="10.5" fill="#475569" letter-spacing="0.4">
+      Open-Source Contributions &#183; Applied AI &#183; Systems &amp; Full-Stack Engineering
+    </text>
+  </g>
+</svg>
