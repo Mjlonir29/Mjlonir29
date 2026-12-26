@@ -76,7 +76,7 @@
 
 ### 🌍 `open_source // upstream_contributions`
 
-> **15 Pull Requests** across **9 open-source projects** — **5 Merged** & **10 Active / Open** *(verified as of Dec 2026)*
+> **15 Pull Requests** across **10 open-source repositories** — **5 Merged** & **10 Active / Open** *(verified as of Dec 2026)*
 
 <table>
   <thead>
