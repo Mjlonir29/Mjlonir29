@@ -25,7 +25,7 @@
       <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FMjlonir29&query=%24.public_repos&label=Public%20Repos&style=for-the-badge&color=4F46E5&labelColor=0D1117&logo=github&logoColor=A5B4FC" alt="Public Repos" />
     </a>
     <a href="#open-source">
-      <img src="https://img.shields.io/badge/Open%20Source-5%20Merged%20%7C%2010%20Open-059669?style=for-the-badge&labelColor=0D1117&logo=git&logoColor=34D399" alt="Open Source PRs" />
+      <img src="https://img.shields.io/badge/Open%20Source-7%20Merged%20%7C%208%20Open-059669?style=for-the-badge&labelColor=0D1117&logo=git&logoColor=34D399" alt="Open Source PRs" />
     </a>
   </p>
 
@@ -57,7 +57,7 @@
   "handle": "@Mjlonir29",
   "location": "India 🇮🇳",
   "education": "B.Tech CSE — Brainware University",
-  "bio": "Python is fun | Contributing to OpenWISP",
+  "bio": "Python is fun | Contributing to OpenWISP, Mesa & Zulip",
   "current_focus": [
     "Open-source contributions in Python, Django & agent-based modeling",
     "Applied AI/ML, Computer Vision & self-contained inference pipelines",
@@ -78,7 +78,7 @@
 
 ### 🌍 `open_source // upstream_contributions`
 
-> **15 Pull Requests** across **10 open-source repositories** — **5 Merged** & **10 Active / Open** *(verified as of Dec 2026)*
+> **15 Pull Requests** across **10 open-source repositories** — **7 Merged** & **8 Open**
 
 <table>
   <thead>
@@ -126,8 +126,8 @@
     </tr>
     <tr>
       <td><a href="https://github.com/Bash-Entertainment/bash-fighter"><b>Bash-Entertainment/bash-fighter</b></a></td>
-      <td>Dismiss attack prompt on first input (<code>#331</code>), mirror attack poses (<code>#342</code>), P1/P2 labels (<code>#332</code>)</td>
-      <td align="center"><img src="https://img.shields.io/badge/1%20MERGED-8957E5?style=flat-square" alt="Merged" /> <img src="https://img.shields.io/badge/2%20OPEN-238636?style=flat-square" alt="Open" /></td>
+      <td>Dismiss attack prompt on first input (<code>#331</code>), P1/P2 labels (<code>#332</code>), mirror attack poses (<code>#342</code>)</td>
+      <td align="center"><img src="https://img.shields.io/badge/3%20MERGED-8957E5?style=flat-square" alt="Merged" /></td>
     </tr>
     <tr>
       <td><a href="https://github.com/caesar0301/treelib"><b>caesar0301/treelib</b></a></td>
@@ -381,7 +381,7 @@
     </tr>
     <tr>
       <td><b>💻 Environment</b></td>
-      <td>Windows 11 + WSL2 Linux · VS Code · PowerShell 7 / Zsh</td>
+      <td>Windows 11 · VS Code · PowerShell · Git</td>
     </tr>
     <tr>
       <td><b>🎯 Next Milestones</b></td>
