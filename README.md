@@ -26,7 +26,7 @@
     </a>
     <!-- OSS_BADGE:START -->
     <a href="#open-source">
-      <img src="https://img.shields.io/badge/Open%20Source-8%20Merged%20%7C%207%20Open-059669?style=for-the-badge&labelColor=0D1117&logo=git&logoColor=34D399" alt="Open Source PRs" />
+      <img src="https://img.shields.io/badge/Open%20Source-9%20Merged%20%7C%206%20Open-059669?style=for-the-badge&labelColor=0D1117&logo=git&logoColor=34D399" alt="Open Source PRs" />
     </a>
     <!-- OSS_BADGE:END -->
   </p>
@@ -81,7 +81,7 @@
 ### 🌍 `open_source // upstream_contributions`
 
 <!-- OSS_SECTION:START -->
-> **15 Pull Requests** across **10 open-source repositories** — **8 Merged** & **7 Open**
+> **15 Pull Requests** across **9 open-source repositories** — **9 Merged** & **6 Open**
 
 <table>
   <thead>
@@ -94,8 +94,8 @@
   <tbody>
     <tr>
       <td><a href="https://github.com/Bash-Entertainment/bash-fighter"><b>Bash-Entertainment/bash-fighter</b></a></td>
-      <td>• <a href="https://github.com/Bash-Entertainment/bash-fighter/pull/351"><code>#351</code></a> Aim up air and down air limbs into their hitboxes (#346)<br/>• <a href="https://github.com/Bash-Entertainment/bash-fighter/pull/345"><code>#345</code></a> Make left and right attack limb poses mirror (#342)<br/>• <a href="https://github.com/Bash-Entertainment/bash-fighter/pull/344"><code>#344</code></a> Label local players P1 and P2 (#332)<br/>• <a href="https://github.com/Bash-Entertainment/bash-fighter/pull/333"><code>#333</code></a> Dismiss local match attack prompt on first human attack (#331)</td>
-      <td align="center"><img src="https://img.shields.io/badge/4%20MERGED-8957E5?style=flat-square" alt="Merged" /></td>
+      <td>• <a href="https://github.com/Bash-Entertainment/bash-fighter/pull/355"><code>#355</code></a> app,render: draw knockout burst at pre-limbo position across all modes (#341)<br/>• <a href="https://github.com/Bash-Entertainment/bash-fighter/pull/351"><code>#351</code></a> Aim up air and down air limbs into their hitboxes (#346)<br/>• <a href="https://github.com/Bash-Entertainment/bash-fighter/pull/345"><code>#345</code></a> Make left and right attack limb poses mirror (#342)<br/>• <a href="https://github.com/Bash-Entertainment/bash-fighter/pull/344"><code>#344</code></a> Label local players P1 and P2 (#332)<br/>• <a href="https://github.com/Bash-Entertainment/bash-fighter/pull/333"><code>#333</code></a> Dismiss local match attack prompt on first human attack (#331)</td>
+      <td align="center"><img src="https://img.shields.io/badge/5%20MERGED-8957E5?style=flat-square" alt="Merged" /></td>
     </tr>
     <tr>
       <td><a href="https://github.com/zulip/python-zulip-api"><b>zulip/python-zulip-api</b></a></td>
@@ -116,11 +116,6 @@
       <td><a href="https://github.com/Xylos-Labs/agent-memory-mini"><b>Xylos-Labs/agent-memory-mini</b></a></td>
       <td><a href="https://github.com/Xylos-Labs/agent-memory-mini/pull/416"><code>#416</code></a> Remove a tag from a note with edit --remove-tag</td>
       <td align="center"><img src="https://img.shields.io/badge/MERGED-8957E5?style=flat-square" alt="Merged" /></td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/Priyanshu-byte-coder/devtrack"><b>Priyanshu-byte-coder/devtrack</b></a></td>
-      <td><a href="https://github.com/Priyanshu-byte-coder/devtrack/pull/5381"><code>#5381</code></a> Use supported GraphQL connections for discussion analytics (#5104)</td>
-      <td align="center"><img src="https://img.shields.io/badge/OPEN-238636?style=flat-square" alt="Open" /></td>
     </tr>
     <tr>
       <td><a href="https://github.com/mesa/mesa"><b>mesa/mesa</b></a></td>
