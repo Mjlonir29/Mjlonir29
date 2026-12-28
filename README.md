@@ -26,7 +26,7 @@
     </a>
     <!-- OSS_BADGE:START -->
     <a href="#open-source">
-      <img src="https://img.shields.io/badge/Open%20Source-12%20Merged%20%7C%209%20Open-059669?style=for-the-badge&labelColor=0D1117&logo=git&logoColor=34D399" alt="Open Source PRs" />
+      <img src="https://img.shields.io/badge/Open%20Source-18%20Merged%20%7C%208%20Open-059669?style=for-the-badge&labelColor=0D1117&logo=git&logoColor=34D399" alt="Open Source PRs" />
     </a>
     <!-- OSS_BADGE:END -->
   </p>
@@ -81,7 +81,7 @@
 ### 🌍 `open_source // upstream_contributions`
 
 <!-- OSS_SECTION:START -->
-> **21 Pull Requests** across **12 open-source repositories** — **12 Merged** & **9 Open**
+> **26 Pull Requests** across **11 open-source repositories** — **18 Merged** & **8 Open**
 
 <table>
   <thead>
@@ -94,8 +94,8 @@
   <tbody>
     <tr>
       <td><a href="https://github.com/Bash-Entertainment/bash-fighter"><b>Bash-Entertainment/bash-fighter</b></a></td>
-      <td>• <a href="https://github.com/Bash-Entertainment/bash-fighter/pull/358"><code>#358</code></a> Dispose controls hint on match end and leave (#343)<br/>• <a href="https://github.com/Bash-Entertainment/bash-fighter/pull/357"><code>#357</code></a> Snap respawn interpolation instead of blending from limbo (#354)<br/>• <a href="https://github.com/Bash-Entertainment/bash-fighter/pull/356"><code>#356</code></a> Ignore socket drops after match has ended (#353)<br/>• <a href="https://github.com/Bash-Entertainment/bash-fighter/pull/355"><code>#355</code></a> app,render: draw knockout burst at pre-limbo position across all modes (#341)<br/>• <a href="https://github.com/Bash-Entertainment/bash-fighter/pull/351"><code>#351</code></a> Aim up air and down air limbs into their hitboxes (#346)<br/>• <a href="https://github.com/Bash-Entertainment/bash-fighter/pull/345"><code>#345</code></a> Make left and right attack limb poses mirror (#342)<br/>• <a href="https://github.com/Bash-Entertainment/bash-fighter/pull/344"><code>#344</code></a> Label local players P1 and P2 (#332)<br/>• <a href="https://github.com/Bash-Entertainment/bash-fighter/pull/333"><code>#333</code></a> Dismiss local match attack prompt on first human attack (#331)</td>
-      <td align="center"><img src="https://img.shields.io/badge/8%20MERGED-8957E5?style=flat-square" alt="Merged" /></td>
+      <td>• <a href="https://github.com/Bash-Entertainment/bash-fighter/pull/376"><code>#376</code></a> Read whichever controller the online player is holding (#324)<br/>• <a href="https://github.com/Bash-Entertainment/bash-fighter/pull/375"><code>#375</code></a> Support controller d-pad movement (#323)<br/>• <a href="https://github.com/Bash-Entertainment/bash-fighter/pull/374"><code>#374</code></a> Land falling debris on surfaces with matched width (#370)<br/>• <a href="https://github.com/Bash-Entertainment/bash-fighter/pull/371"><code>#371</code></a> Keep held shield active when shieldstun ends (#328)<br/>• <a href="https://github.com/Bash-Entertainment/bash-fighter/pull/364"><code>#364</code></a> Handle disconnected waiting-room seats cleanly (#360)<br/>• <a href="https://github.com/Bash-Entertainment/bash-fighter/pull/363"><code>#363</code></a> Mark item pickup caption seen only after full duration (#361)<br/>• <a href="https://github.com/Bash-Entertainment/bash-fighter/pull/362"><code>#362</code></a> Wait 15s before ending abandoned match (#359)<br/>• <a href="https://github.com/Bash-Entertainment/bash-fighter/pull/358"><code>#358</code></a> Dispose controls hint on match end and leave (#343)<br/>• <a href="https://github.com/Bash-Entertainment/bash-fighter/pull/357"><code>#357</code></a> Snap respawn interpolation instead of blending from limbo (#354)<br/>• <a href="https://github.com/Bash-Entertainment/bash-fighter/pull/356"><code>#356</code></a> Ignore socket drops after match has ended (#353)<br/>• <a href="https://github.com/Bash-Entertainment/bash-fighter/pull/355"><code>#355</code></a> app,render: draw knockout burst at pre-limbo position across all modes (#341)<br/>• <a href="https://github.com/Bash-Entertainment/bash-fighter/pull/351"><code>#351</code></a> Aim up air and down air limbs into their hitboxes (#346)<br/>• <a href="https://github.com/Bash-Entertainment/bash-fighter/pull/345"><code>#345</code></a> Make left and right attack limb poses mirror (#342)<br/>• <a href="https://github.com/Bash-Entertainment/bash-fighter/pull/344"><code>#344</code></a> Label local players P1 and P2 (#332)<br/>• <a href="https://github.com/Bash-Entertainment/bash-fighter/pull/333"><code>#333</code></a> Dismiss local match attack prompt on first human attack (#331)</td>
+      <td align="center"><img src="https://img.shields.io/badge/14%20MERGED-8957E5?style=flat-square" alt="Merged" /> <img src="https://img.shields.io/badge/OPEN-238636?style=flat-square" alt="Open" /></td>
     </tr>
     <tr>
       <td><a href="https://github.com/sugarlabs/musicblocks"><b>sugarlabs/musicblocks</b></a></td>
@@ -111,11 +111,6 @@
       <td><a href="https://github.com/sympy/sympy"><b>sympy/sympy</b></a></td>
       <td><a href="https://github.com/sympy/sympy/pull/32013"><code>#32013</code></a> physics.hep: support TensAdd in simplify_gamma_expression</td>
       <td align="center"><img src="https://img.shields.io/badge/OPEN-238636?style=flat-square" alt="Open" /></td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/zulip/python-zulip-api"><b>zulip/python-zulip-api</b></a></td>
-      <td>• <a href="https://github.com/zulip/python-zulip-api/pull/990"><code>#990</code></a> api: Strip URL path parameters from request body<br/>• <a href="https://github.com/zulip/python-zulip-api/pull/989"><code>#989</code></a> rss: Skip empty lines in feeds file</td>
-      <td align="center"><img src="https://img.shields.io/badge/2%20OPEN-238636?style=flat-square" alt="Open" /></td>
     </tr>
     <tr>
       <td><a href="https://github.com/mesa/mesa-examples"><b>mesa/mesa-examples</b></a></td>
